@@ -28,6 +28,12 @@
     justify-content: right;
     gap: 1rem;
     margin-block: 0 1rem;
+
+    button:focus-visible {
+      &, span {
+        color: var(--color-white);
+      }
+    }
   }
 
   .AboutMe,
